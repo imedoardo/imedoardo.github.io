@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nociti's website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar-wrapper">
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="#" class="active" onclick="showPage('home')">Home</a></li>
+        <li><a href = "#" onclick="showPage('competences')">My competences</a></li>
+        <li><a href = "#" onclick="showPage('about')">About me</a></li>
+        <li><a href = "#" onclick="showPage('contacts')">Contacts</a></li>
+      </ul>
+
+    </nav>
+  </header>
+ <section id="home" class="page">
+  <br><br><br>
+  
+<h1>Ciao sono Edoardo,</h1>
+<h1>
+  <span class="typing">Studente di informatica</span>
+</h1>
+
+  <br> <br>
+  <h2>Benvenuti nel mio sito!</h2>
+</section>
+
+<section id="competences" class="page" hidden>
+  <br><br><h1>Le mie competenze:</h1>
+  <br><br>
+  <h2>...</h2>
+</section>
+
+<section id="about" class="page" hidden>
+ <br><br> 
+ <h2>...</h2><br><br>
+</section>
+
+<section id="contacts" class="page" hidden>
+  <br>
+  <h1> Contattami
+  </h1>
+  <br>
+  <div class = "container"></div>
+  <div class = "contact-card">
+  <h3>Email</h3>
+  <p>La mia email personale</p>
+  <a href = "mailto:22257@studenti.marconiverona.edu.it">Scrivimi</a>
+  </div>
+
+  <div class = "contact-card">
+    <h3>Github</h3>
+    <p>I miei progetti</p>
+    <a href = "https://Github.com/imedoardo" target = "_blank">visita il profilo</a>
+
+</div>
+
+
+  </div>
+</section>
+
+<script>
+
+
+function showPage(pageId) {
+
+  document.querySelectorAll('.page').forEach(page => {
+    page.hidden = true;
+  });
+
+  document.getElementById(pageId).hidden = false;
+
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.classList.remove('active');
+  });
+
+  event.currentTarget.classList.add('active');
+
+  window.scrollTo(0, 0);
+}
+
+</script>
+</body>
+</html>
